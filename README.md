@@ -1,0 +1,2 @@
+# shelfwatch-ai-automated-amazon-product-monitoring-restock-alerts
+A Chrome extension and web app that monitors Amazon product listings for stock levels, price changes, and new variations, sending instant alerts to sellers when restocking is needed or competitors change prices. With Amazon's third-party seller marketplace generating $390B annually and inventory management being sellers' #1 pain point, this tool ad
